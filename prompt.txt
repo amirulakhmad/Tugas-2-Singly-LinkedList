@@ -1,0 +1,23 @@
+Tools AI yang digunakan: Deepseek
+
+Prompt yang digunakan:
+"Bantu saya membuat program Java dan Python menggunakan struktur data Singly LinkedList 
+untuk menyimpan data mahasiswa (nim dan nama). 
+Program harus memiliki menu: 
+1. Insert at beginning, 
+2. Insert at given position, 
+3. Insert at end, 
+4. Delete from beginning, 
+5. Delete given position, 
+6. Delete from end, 
+7. Delete first occurrence by nim, 
+8. Show data, 
+9. Exit. 
+Setiap insert count +1, setiap delete count -1. Tidak boleh pakai library bawaan untuk operasi LinkedList."
+
+Penjelasan implementasi:
+- Membuat class Mahasiswa dengan atribut nim, nama, dan next
+- Membuat class LinkedListMahasiswa dengan atribut head dan count
+- Mengimplementasikan semua method sesuai permintaan (insert, delete, show)
+- Menambahkan validasi input untuk posisi yang tidak valid
+- Menampilkan pesan sukses atau error untuk setiap operasi
